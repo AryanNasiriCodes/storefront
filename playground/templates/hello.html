@@ -1,0 +1,56 @@
+<html>
+  <body>
+    {% if name %}
+    <h1>hola {{ name }}</h1>
+    {% else %}
+    <h1>hola mola</h1>
+    {% endif %}
+    <!-- {{ order_count }} {{ product_sum }} {{customer1}} {{total}} -->
+
+    <ul>
+      {% for result in results %}
+        <li>Order ID: {{ result.id }} - Name: {{ result.first_name }} {{result.last_name}}</li>
+      {% endfor %}
+    </ul>
+
+    <!-- {% for order in orders %} 
+    <li>{{ order.id }} - {{ order.customer.first_name }} - {{order.orderitem_set.first.product.title}}</li>
+    {% empty %}
+    <p>No orders found</p>
+    {% endfor %} -->
+    <!-- <li>{{ ord.placed_at }}</li> -->
+
+    <!-- <ul>
+    {% for product in products %}
+    <li>{{ product.title }} ${{product.unit_price}}</li>
+    {% empty %}
+    <p>No products found</p>
+    {% endfor %} 
+    </ul>  -->
+
+    <!-- {% for item in items %}
+    <p>{{ item }}</p>
+    {% empty %}
+    <p>No items found</p>
+    {% endfor %}  -->
+
+    <!-- {% for prod in inventory %}
+    <p>{{ prod.title }} {{prod.inventory}}</p>
+    {% empty %}
+    <p>No products found</p>
+    {% endfor %}
+     -->
+
+    <!-- {% for cols in collectings %}
+    <p>{{ cols.title }}</p>
+    {% empty %}
+    <p>No collections found</p>
+    {% endfor %} -->
+
+    <!-- {% for customer in customers %}
+    <p>{{ customer.first_name }} {{ customer.last_name }}</p>
+    {% empty %}
+    <p>No customer found</p> -->
+    <!-- {% endfor %} -->
+  </body>
+</html>
